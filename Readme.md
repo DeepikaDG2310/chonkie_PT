@@ -1,4 +1,4 @@
-# 🦛 Chonkie_PT: Technical Deep Dive & Blog
+# 🦫 Chonkie_PT: Technical Deep Dive & Blog
 
 Welcome to **Chonkie_PT**. This repository serves as a **technical blog and implementation playground** for the **Chonkie SDK** — the lightweight, lightning-fast **"pygmy hippo" of the chunking world**.
 
