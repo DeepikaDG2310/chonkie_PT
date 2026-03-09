@@ -1,0 +1,40 @@
+chonkie==1.5.0
+chonkie[st]
+jupyter
+notebook
+python-dotenv
+matplotlib
+seaborn
+pandas
+tokenizers
+google-generativeai
+numpy
+
+# Advanced tutorial dependencies
+chromadb
+pinecone-client
+datasets
+
+
+# ============================================
+# LLM INTEGRATIONS
+# ============================================
+llama-index-llms-openai
+llama-index-llms-anthropic
+llama-index-embeddings-bedrock
+#lama-index-llms-bedrock-converse
+llama_index-llms-google_genai
+
+
+# ============================================
+# EMBEDDING INTEGRATIONS
+# ============================================
+llama-index-embeddings-openai
+llama-index-embeddings-huggingface
+llama_index-embeddings-google_genai
+
+
+# ============================================
+# Document Parsers
+# ============================================  
+docling==2.68.0
